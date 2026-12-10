@@ -14,9 +14,6 @@ public class SumOfEvenOdd{
         }else{
             odd=odd+arr[i];
         }
-        
-        
-      
     }
     System.out.println("sum of Even number is --->:"+ even);
     System.out.println("sum of odd number is --->:"+ odd);
