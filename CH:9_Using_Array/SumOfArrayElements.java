@@ -9,7 +9,6 @@ public class SumOfArrayElements{
       System.out.println("enter first number:");
       arr[i]=input.nextInt();
       sum=sum+arr[i];
-      
     }
     System.out.println("sum of array is --->:"+ sum);
   }
